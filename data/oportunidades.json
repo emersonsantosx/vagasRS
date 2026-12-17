@@ -1,15 +1,28 @@
 {
-  "atualizado_em": "2026-12-16T20:52:19.876797+00:00",
+  "atualizado_em": "2026-12-17T17:45:51.014177+00:00",
   "publicacoes": [
     {
-      "id": "https://www.pmpf.rs.gov.br/transparencia/wp-content/uploads/sites/31/2026/12/concPublico2026-edital195-161222026.pdf",
-      "titulo": "Edital 195/2026",
+      "id": "https://www.pmpf.rs.gov.br/transparencia/wp-content/uploads/sites/31/2026/12/concPulico2026-hospital-portaria386-17122026.pdf",
+      "titulo": "Portaria 385/2026",
       "municipio": "Passo Fundo",
       "orgao": "Passo Fundo",
       "categoria": "seletivo",
-      "url": "https://www.pmpf.rs.gov.br/transparencia/wp-content/uploads/sites/31/2026/12/concPublico2026-edital195-161222026.pdf",
-      "link": "https://www.pmpf.rs.gov.br/transparencia/wp-content/uploads/sites/31/2026/12/concPublico2026-edital195-161222026.pdf",
-      "prazo_inscricao": "2026-12-16",
+      "url": "https://www.pmpf.rs.gov.br/transparencia/wp-content/uploads/sites/31/2026/12/concPulico2026-hospital-portaria386-17122026.pdf",
+      "link": "https://www.pmpf.rs.gov.br/transparencia/wp-content/uploads/sites/31/2026/12/concPulico2026-hospital-portaria386-17122026.pdf",
+      "prazo_inscricao": "2026-12-17",
+      "fonte_oficial": true,
+      "fonte_nome": "Passo Fundo",
+      "origem": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/"
+    },
+    {
+      "id": "https://www.pmpf.rs.gov.br/transparencia/wp-content/uploads/sites/31/2026/12/concPulico2026-hospital-portaria387-17122026.pdf",
+      "titulo": "Portaria 387/2026",
+      "municipio": "Passo Fundo",
+      "orgao": "Passo Fundo",
+      "categoria": "seletivo",
+      "url": "https://www.pmpf.rs.gov.br/transparencia/wp-content/uploads/sites/31/2026/12/concPulico2026-hospital-portaria387-17122026.pdf",
+      "link": "https://www.pmpf.rs.gov.br/transparencia/wp-content/uploads/sites/31/2026/12/concPulico2026-hospital-portaria387-17122026.pdf",
+      "prazo_inscricao": "2026-12-17",
       "fonte_oficial": true,
       "fonte_nome": "Passo Fundo",
       "origem": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/"
@@ -22,7 +35,7 @@
       "categoria": "concurso",
       "url": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/ano-2026/",
       "link": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/ano-2026/",
-      "prazo_inscricao": "2026-12-16",
+      "prazo_inscricao": "2026-12-17",
       "fonte_oficial": true,
       "fonte_nome": "Passo Fundo",
       "origem": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/"
@@ -35,7 +48,7 @@
       "categoria": "concurso",
       "url": "https://inqc.org.br/index.php?tela=32",
       "link": "https://inqc.org.br/index.php?tela=32",
-      "prazo_inscricao": "2026-12-16",
+      "prazo_inscricao": "2026-12-17",
       "fonte_oficial": true,
       "fonte_nome": "Passo Fundo",
       "origem": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/"
@@ -48,7 +61,7 @@
       "categoria": "concurso",
       "url": "https://www.pmpf.rs.gov.br/transparencia/editaisleipaulogustavo/",
       "link": "https://www.pmpf.rs.gov.br/transparencia/editaisleipaulogustavo/",
-      "prazo_inscricao": "2026-12-16",
+      "prazo_inscricao": "2026-12-17",
       "fonte_oficial": true,
       "fonte_nome": "Passo Fundo",
       "origem": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/"
@@ -61,7 +74,7 @@
       "categoria": "concurso",
       "url": "https://www.pmpf.rs.gov.br/secretaria-de-administracao/servicos/postergacao-de-vaga/",
       "link": "https://www.pmpf.rs.gov.br/secretaria-de-administracao/servicos/postergacao-de-vaga/",
-      "prazo_inscricao": "2026-12-16",
+      "prazo_inscricao": "2026-12-17",
       "fonte_oficial": true,
       "fonte_nome": "Passo Fundo",
       "origem": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/"
