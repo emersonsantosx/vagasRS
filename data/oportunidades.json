@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T05:16:02.031958+00:00",
+  "atualizado_em": "2026-12-28T22:06:19.407075+00:00",
   "publicacoes": [
     {
       "id": "https://www.pmpf.rs.gov.br/transparencia/wp-content/uploads/sites/31/2026/12/concPublico2026-edital196-181222026.pdf",
@@ -22,7 +22,7 @@
       "categoria": "concurso",
       "url": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/ano-2026/",
       "link": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/ano-2026/",
-      "prazo_inscricao": "2027-01-05",
+      "prazo_inscricao": "2027-01-14",
       "fonte_oficial": true,
       "fonte_nome": "Passo Fundo",
       "origem": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/"
@@ -35,7 +35,7 @@
       "categoria": "concurso",
       "url": "https://inqc.org.br/index.php?tela=32",
       "link": "https://inqc.org.br/index.php?tela=32",
-      "prazo_inscricao": "2027-01-05",
+      "prazo_inscricao": "2027-01-14",
       "fonte_oficial": true,
       "fonte_nome": "Passo Fundo",
       "origem": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/"
@@ -48,7 +48,7 @@
       "categoria": "concurso",
       "url": "https://www.pmpf.rs.gov.br/transparencia/editaisleipaulogustavo/",
       "link": "https://www.pmpf.rs.gov.br/transparencia/editaisleipaulogustavo/",
-      "prazo_inscricao": "2027-01-05",
+      "prazo_inscricao": "2027-01-14",
       "fonte_oficial": true,
       "fonte_nome": "Passo Fundo",
       "origem": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/"
@@ -61,7 +61,20 @@
       "categoria": "concurso",
       "url": "https://www.pmpf.rs.gov.br/secretaria-de-administracao/servicos/postergacao-de-vaga/",
       "link": "https://www.pmpf.rs.gov.br/secretaria-de-administracao/servicos/postergacao-de-vaga/",
-      "prazo_inscricao": "2027-01-05",
+      "prazo_inscricao": "2027-01-14",
+      "fonte_oficial": true,
+      "fonte_nome": "Passo Fundo",
+      "origem": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/"
+    },
+    {
+      "id": "https://www.pmpf.rs.gov.br/transparencia/wp-content/uploads/sites/31/2026/12/concPublico2026-edital198-28122026.pdf",
+      "titulo": "Edital 198/2026",
+      "municipio": "Passo Fundo",
+      "orgao": "Passo Fundo",
+      "categoria": "seletivo",
+      "url": "https://www.pmpf.rs.gov.br/transparencia/wp-content/uploads/sites/31/2026/12/concPublico2026-edital198-28122026.pdf",
+      "link": "https://www.pmpf.rs.gov.br/transparencia/wp-content/uploads/sites/31/2026/12/concPublico2026-edital198-28122026.pdf",
+      "prazo_inscricao": "2027-01-14",
       "fonte_oficial": true,
       "fonte_nome": "Passo Fundo",
       "origem": "https://www.pmpf.rs.gov.br/transparencia/concurso-publico/"
